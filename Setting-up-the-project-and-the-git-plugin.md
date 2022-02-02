@@ -1,0 +1,25 @@
+This is a quick guide to get started working on the project.
+
+You will need to have git installed on your system.
+
+* Start by going to the directory where you which this project to be stored.
+
+* Open a terminal, then type in : `git clone https://github.com/axel37/godot-quake-movement.git`
+
+* Open the newly-downloaded project in Godot
+
+* Go to the asset library, and install the Git VCS plugin
+
+* Go to Project > Version Control > Set up version control
+
+* Select Git, click Initialize, then close the menu. You should now see a new `Commit` tab in the right-hand sidebar, next to Inspector and Node
+
+* In your terminal, type `git status` to make sure everything worked properly
+
+* In the terminal, type `git remote add github "https://github.com/axel37/godot-quake-movement.git"` (*Note that you can replace `github` with whatever you like, this is used to identify the distant server)
+
+Now you should be ready to work !
+
+Don't forget to create a new branch when making changes :  `git branch my-new-feature && git checkout my-new-feature`
+
+When you're done, push your changes with `git push github` (*Replace `github` with the name you set previously when doing a `git remote add`*)
