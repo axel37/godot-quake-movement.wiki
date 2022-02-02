@@ -16,7 +16,7 @@ You will need to have [git](https://git-scm.com) installed on your system.
 
 * In your terminal, type `git status` to make sure everything worked properly
 
-* In the terminal, type `git remote add github "https://github.com/axel37/godot-quake-movement.git"` (*Note that you can replace `github` with whatever you like, this is used to identify the distant server)
+* In the terminal, type `git remote add github "https://github.com/axel37/godot-quake-movement.git"` (*Note that you can replace `github` with whatever you like, this is used to identify the distant server*)
 
 Now you should be ready to work !
 
