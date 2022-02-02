@@ -8,7 +8,7 @@ You will need to have [git](https://git-scm.com) installed on your system.
 
 * Open the newly-downloaded project in Godot
 
-* Go to the asset library, and install the Git VCS plugin
+* ~~Go to the asset library, and install the Git VCS plugin~~ **EDIT :** *The plugin should be bundled with the project, so you don't need to download it again.*
 
 * Go to Project > Version Control > Set up version control
 
