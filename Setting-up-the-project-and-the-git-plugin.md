@@ -1,6 +1,6 @@
 This is a quick guide to get started working on the project.
 
-You will need to have git installed on your system.
+You will need to have [git](https://git-scm.com) installed on your system.
 
 * Start by going to the directory where you which this project to be stored.
 
