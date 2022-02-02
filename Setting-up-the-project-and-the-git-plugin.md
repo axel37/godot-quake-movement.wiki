@@ -12,7 +12,7 @@ You will need to have [git](https://git-scm.com) installed on your system.
 
 * Go to Project > Version Control > Set up version control
 
-* Select Git, click Initialize, then close the menu. You should now see a new `Commit` tab in the right-hand sidebar, next to Inspector and Node
+* Select GitAPI, click Initialize, then close the menu. You should now see a new `Commit` tab in the right-hand sidebar, next to Inspector and Node
 
 * In your terminal, type `git status` to make sure everything worked properly
 
