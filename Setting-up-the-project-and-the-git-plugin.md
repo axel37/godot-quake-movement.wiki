@@ -2,6 +2,8 @@ This is a quick guide to get started working on the project.
 
 You will need to have [git](https://git-scm.com) installed on your system.
 
+**EDIT :** *You may be able to manually download the project from github then use the godot plugin without installing git.* 
+
 * Start by going to the directory where you wish to store the project.
 
 * Open a terminal in this directory, then type in : `git clone https://github.com/axel37/godot-quake-movement.git`
